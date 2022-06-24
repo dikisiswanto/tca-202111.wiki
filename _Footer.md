@@ -1,0 +1,1 @@
+Wiki ini berisi aset konten dari blog [trivusi.web.id](https://www.trivusi.web.id)
